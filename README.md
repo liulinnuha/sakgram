@@ -37,8 +37,8 @@ A complete Python 3 toolkit for Instagram automation and data scraping, built on
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/instagram-automation.git
-cd instagram-automation
+git clone https://github.com/liulinnuha/sakgram.git
+cd sakgram
 ```
 
 ### 2. Create and activate a virtual environment
