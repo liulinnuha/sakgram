@@ -1,0 +1,31 @@
+# ── Secrets & session ─────────────────────────────
+.env
+session.json
+*.session
+
+# ── Output data ───────────────────────────────────
+output/
+logs/
+
+# ── Python ────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+.venv/
+venv/
+env/
+
+# ── IDEs ──────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
